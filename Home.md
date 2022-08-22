@@ -12,5 +12,11 @@ After the git clone of the repository, start the docker-compose file that is car
 
 `docker compose up`
 
+After the process is done, export the image to a tar file:
+
+`cd /your/dir-for-file-save`
+
+`docker save -o mwpa_1.0.tar mwpa/mwpa:1.0`
+
 ## 2. Upload image to dev-machine
 ## 3. Install with 'docker compose'
